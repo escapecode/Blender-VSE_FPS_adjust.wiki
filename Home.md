@@ -1,5 +1,7 @@
 # Overview
-Automatically wrap selected strips into meta with movie speed adjust to scene FPS\nBlender is FPS based not seconds based (like movies are).  This add-on handles the conversion.\n  
+In Blender's Video Sequence Editor, automatically wrap selected strips into meta with movie speed adjust to scene FPS
+
+Blender is FPS based not seconds based (like movies are).  This add-on handles the conversion.
 
 # Features
 ## Video Editor
@@ -20,7 +22,10 @@ Make sure to download the .py script applicable to your version of Blender, and 
 In Blender, the add-on is located in the **Sequencer** section and is named **Meta Adjust Video Speed to Render**
 
 # Requirements
-Exiftool is needed on your computer to use this add-on (e.g. apt-get install libimage-exiftool-perl_8.60-2), http://www.sno.phy.queensu.ca/~phil/exiftool/, https://smarnach.github.io/pyexiftool/ and rename to exiftool.exe or exiftool and put in C:\Windows or /usr/bin, etc. put exiftool.py in blender/2.7x/python/lib/ or other lib folder\n   https://developer.blender.org/diffusion/BAC/repository/master/
+Exiftool is needed on your computer to use this add-on (e.g. apt-get install libimage-exiftool-perl_8.60-2), http://www.sno.phy.queensu.ca/~phil/exiftool/, https://smarnach.github.io/pyexiftool/ and rename to exiftool.exe or exiftool and put in C:\Windows or /usr/bin, etc. put exiftool.py in blender/2.7x/python/lib/ or other lib folder
 
 # Limitations
 This meta uses a Blender **Speed effect**, which has a multiply speed argument with only a precision to .00
+
+# Notes
+This script will opefully be updated on https://developer.blender.org/diffusion/BAC/repository/master/
