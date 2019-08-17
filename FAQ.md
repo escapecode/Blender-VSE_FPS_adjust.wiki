@@ -1,0 +1,2 @@
+## Is the add-on available as a Zip file for my specific Blender version?
+Only a zip file for Blender 2.79 is available at this time.  It is located in the releases folder.  Zip releases are not up to date with the newest source code changes.
