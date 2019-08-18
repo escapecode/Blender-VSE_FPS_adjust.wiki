@@ -16,16 +16,8 @@ Also panel put under 'Render' properties section called **Auto-adjust VSE FPS**.
 ## Search lookup
 Search on **Meta Adjust Video Speed to Render**
 
-# Enabling Add-on
-Make sure to download the .py script applicable to your version of Blender, and put it in your Blender add-ons folder
-
-In Blender, the add-on is located in the **Sequencer** section and is named **Meta Adjust Video Speed to Render**
-
-# Requirements
-Exiftool is needed on your computer to use this add-on (e.g. apt-get install libimage-exiftool-perl_8.60-2), http://www.sno.phy.queensu.ca/~phil/exiftool/, https://smarnach.github.io/pyexiftool/ and rename to exiftool.exe or exiftool and put in C:\Windows or /usr/bin, etc. put exiftool.py in blender/2.7x/python/lib/ or other lib folder
-
 # Limitations
 This meta uses a Blender **Speed effect**, which has a multiply speed argument with only a precision to .00
 
 # Notes
-This script will opefully be updated on https://developer.blender.org/diffusion/BAC/repository/master/
+This script will hopefully be updated on https://developer.blender.org/diffusion/BAC/repository/master/
